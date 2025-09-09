@@ -1,0 +1,21 @@
+{
+  "name": "os-react-ssr-css",
+  "version": "0.0.2",
+  "description": "OneSoft react ssr css",
+  "main": "dist/index.js",
+  "types": "dist/types/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "author": "One soft",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.4.2",
+    "ts-node": "10.9.2",
+    "@types/node": "22.7.6"
+  }
+}
